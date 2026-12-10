@@ -1,0 +1,51 @@
+:root{--ink:#16232b;--side:#12303d;--bg:#eef2f4;--card:#fff;--line:#d6dee3;--muted:#5d6e78;--accent:#0b7a75;--warn:#b45f06;--bad:#b3261e;--ok:#1b7f4b}
+@media (prefers-color-scheme:dark){:root{--ink:#e6edf0;--side:#0b1d26;--bg:#101a20;--card:#17252d;--line:#2a3b45;--muted:#93a6b0;--accent:#3cc2ba;--warn:#f0a23b;--bad:#ff8a80;--ok:#5fd394}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);display:flex;min-height:100vh}
+nav{width:220px;background:var(--side);color:#e6edf0;padding:20px 14px;display:flex;flex-direction:column;gap:4px;flex-shrink:0}
+nav h1{font-size:17px;margin:0 8px 18px;font-weight:650;letter-spacing:.2px}
+nav a{color:#c4d3da;text-decoration:none;padding:8px 10px;border-radius:6px}
+nav a:hover,nav a.on{background:rgba(255,255,255,.1);color:#fff}
+nav .who{margin-top:auto;font-size:13px;color:#9db1ba;padding:8px}
+main{flex:1;padding:28px 34px;max-width:1100px;min-width:0}
+h2{margin:0 0 18px;font-size:24px;font-weight:650}
+h3{margin:0 0 10px;font-size:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.stat b{display:block;font-size:30px;line-height:1.1}
+.stat span{color:var(--muted);font-size:13px}
+.stat.bad b{color:var(--bad)}.stat.warn b{color:var(--warn)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:600}
+td a{color:var(--accent);text-decoration:none;font-weight:600}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600;border:1px solid var(--line)}
+.P1{color:var(--bad);border-color:var(--bad)}.P2{color:var(--warn);border-color:var(--warn)}.P3{color:var(--accent);border-color:var(--accent)}.P4{color:var(--muted)}
+.breach{color:var(--bad);font-weight:600}.fine{color:var(--ok)}
+label{display:block;font-weight:600;margin:12px 0 4px;font-size:14px}
+input,select,textarea{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit}
+textarea{min-height:110px}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+button,.btn{background:var(--accent);color:#fff;border:0;border-radius:6px;padding:8px 16px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+@media (prefers-color-scheme:dark){button,.btn{color:#06201e}}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.row>*{flex:1;min-width:120px}.row>button{flex:0 0 auto}
+.filters{margin-bottom:14px}
+.muted{color:var(--muted)}
+.comment{border-left:3px solid var(--line);padding:4px 12px;margin:12px 0}
+.comment.internal{border-color:var(--warn);background:rgba(180,95,6,.07)}
+.hint{background:var(--bg);border:1px dashed var(--line);border-radius:6px;padding:8px 12px;margin-top:8px}
+.hint:empty{display:none}
+.login{margin:12vh auto;width:360px}
+.err{color:var(--bad);font-weight:600}
+.two{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+@media (max-width:800px){body{flex-direction:column}nav{width:auto;flex-direction:row;flex-wrap:wrap}nav h1{width:100%}nav .who{margin:0}main{padding:18px}.two{grid-template-columns:1fr}}
+nav form{margin:0}
+.linkbtn{background:none;border:0;color:#c4d3da;padding:0;font:inherit;cursor:pointer;text-decoration:underline}
+.msg{padding:10px 14px;border-radius:6px;margin-bottom:14px;border:1px solid var(--line);background:var(--card)}
+.msg.error{border-color:var(--bad);color:var(--bad)}.msg.success{border-color:var(--ok)}
+.errorlist{color:var(--bad);list-style:none;padding:0;margin:4px 0}
+form div>label{margin-top:12px}
+nav a.active{background:rgba(255,255,255,.1);color:#fff}
+.hint a{display:block}
+.loading{color:var(--muted)}
